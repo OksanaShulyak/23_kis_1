@@ -1,0 +1,16 @@
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\bin\Debug\WpfFirst22_2.exe.config
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\bin\Debug\WpfFirst22_2.exe
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\bin\Debug\WpfFirst22_2.pdb
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\WpfFirst22_2.csproj.AssemblyReference.cache
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\WpfFirst22_2.csproj.SuggestedBindingRedirects.cache
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\MainWindow.g.cs
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\App.g.cs
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\WpfFirst22_2_MarkupCompile.cache
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\WpfFirst22_2_MarkupCompile.lref
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\MainWindow.baml
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\WpfFirst22_2.g.resources
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\WpfFirst22_2.Properties.Resources.resources
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\WpfFirst22_2.csproj.GenerateResource.cache
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\WpfFirst22_2.csproj.CoreCompileInputs.cache
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\WpfFirst22_2.exe
+C:\Users\teach\Desktop\WpfFirst22_2\WpfFirst22_2\obj\Debug\WpfFirst22_2.pdb
