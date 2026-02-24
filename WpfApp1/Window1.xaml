@@ -1,0 +1,38 @@
+﻿<Window x:Class="WpfApp1.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="Window1" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="0.2*"></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition Height="0.2*"></RowDefinition>
+
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+            <TextBox x:Name="tbPoisk" Height="30" Width="200" 
+                     IsEnabled="True"
+                     TextWrapping="Wrap"
+                     TextChanged="tbPoisk_TextChanged" Margin="5"></TextBox>
+        </StackPanel>
+        <DataGrid x:Name="dtgridUser" Grid.Row="1" AutoGenerateColumns="False" ColumnWidth="*" SelectionChanged="dtgridUser_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Фамилия" Binding="{Binding FirstName}"></DataGridTextColumn>
+                <DataGridTextColumn Header="Имя" Binding="{Binding LastName}"></DataGridTextColumn>
+                <DataGridTextColumn Header="Отчество" Binding="{Binding Paramonick}"></DataGridTextColumn>
+                <DataGridTextColumn Header="Логин" Binding="{Binding LoginUser}"></DataGridTextColumn>
+                <DataGridTextColumn Header="Пароль" Binding="{Binding PasswordUser}"></DataGridTextColumn>
+                <DataGridTextColumn Header="Роль в системе" Binding="{Binding TypeUser.Title}"></DataGridTextColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+        <StackPanel Grid.Row="2" Orientation="Horizontal">
+            <Button x:Name="btnAddUser" Click="btnAddUser_Click"  Width="200" Height="50" Content="Добавить пользователя" Margin="5"></Button>
+            <Button x:Name="btnDelUser" Click="btnDelUser_Click" Width="200" Height="50" Content="Удалить пользователя" Margin="5"></Button>
+        </StackPanel>
+
+    </Grid>
+</Window>

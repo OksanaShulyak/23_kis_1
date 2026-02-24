@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Save_DataModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="DataUser">
+    <Key>
+      <PropertyRef Name="idUser" />
+    </Key>
+    <Property Name="idUser" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FirstName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="LastName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Paramonick" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="LoginUser" Type="String" MaxLength="25" FixedLength="false" Unicode="true" />
+    <Property Name="PasswordUser" Type="String" MaxLength="25" FixedLength="false" Unicode="true" />
+    <Property Name="TypeUser" Type="Int32" />
+    <NavigationProperty Name="TypeUser1" Relationship="Self.FK_DataUser_TypeUser" FromRole="DataUser" ToRole="TypeUser" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="TypeUser">
+    <Key>
+      <PropertyRef Name="idType" />
+    </Key>
+    <Property Name="idType" Type="Int32" Nullable="false" />
+    <Property Name="Title" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="DataUser" Relationship="Self.FK_DataUser_TypeUser" FromRole="TypeUser" ToRole="DataUser" />
+  </EntityType>
+  <Association Name="FK_DataUser_TypeUser">
+    <End Role="TypeUser" Type="Self.TypeUser" Multiplicity="0..1" />
+    <End Role="DataUser" Type="Self.DataUser" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TypeUser">
+        <PropertyRef Name="idType" />
+      </Principal>
+      <Dependent Role="DataUser">
+        <PropertyRef Name="TypeUser" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Save_DataEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="DataUser" EntityType="Self.DataUser" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+    <EntitySet Name="TypeUser" EntityType="Self.TypeUser" />
+    <AssociationSet Name="FK_DataUser_TypeUser" Association="Self.FK_DataUser_TypeUser">
+      <End Role="TypeUser" EntitySet="TypeUser" />
+      <End Role="DataUser" EntitySet="DataUser" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>
